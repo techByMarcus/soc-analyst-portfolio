@@ -23,7 +23,6 @@ The case reports distinguish observations from hypotheses. For example, an unusu
 - [Brute-force case: observation and escalation reasoning](cases/brute-force-authentication/README.md#analysis)
 - [Suspicious-login case: why evidence does not prove compromise](cases/suspicious-login/README.md#analyst-assessment)
 - [Phishing case: sender, link, and social-engineering indicators](cases/phishing-email/README.md#evidence-reviewed)
-- [Related authentication investigation with video walkthrough](https://github.com/techByMarcus/real-world-log-investigation)
 
 **Scope:** Controlled training investigations. The case reports do not include original screenshot or log attachments for every observation; I do not present reconstructed artifacts as original evidence.
 
